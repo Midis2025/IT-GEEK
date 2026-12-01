@@ -47,7 +47,7 @@ const SERVICES: Service[] = [
     title: "Antivirus Support",
     text: "Viruses, malware, security software",
     icon: "service-shield",
-    tile: "bg-green-ink",
+    tile: "bg-cyan-ink",
   },
 ];
 
@@ -262,7 +262,7 @@ export function SupportBookingPopup() {
       <div className="max-h-[calc(100dvh-1.5rem)] overflow-y-auto overscroll-contain">
         {/* Header band: brand accent rule and a faint grid, kept light. */}
         <div className="relative border-b border-line bg-subtle px-6 pt-7 pb-6 sm:px-9 sm:pt-8">
-          <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-linear-to-r from-brand to-green-bright" />
+          <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-linear-to-r from-brand to-cyan-bright" />
           <h2
             ref={headingRef}
             id={`${uid}-title`}
@@ -281,7 +281,7 @@ export function SupportBookingPopup() {
         <div className="px-6 py-6 sm:px-9 sm:py-7">
           {success ? (
             <div role="status" className="flex flex-col items-start gap-5">
-              <span className="flex size-14 items-center justify-center rounded-2xl bg-green-soft">
+              <span className="flex size-14 items-center justify-center rounded-2xl bg-cyan-soft">
                 <Icon name="scan-shield" size={28} />
               </span>
               <h3 ref={successRef} tabIndex={-1} className="text-h4 text-heading outline-none">

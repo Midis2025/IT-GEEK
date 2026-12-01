@@ -72,12 +72,12 @@ function ServiceCard({ s }: { s: Service }) {
       <div className="flex items-center justify-between gap-4">
         <span
           className={`flex size-14 items-center justify-center rounded-2xl ring-1 ring-inset ring-white/15 ${
-            s.dark ? "bg-green-ink" : "bg-brand"
+            s.dark ? "bg-cyan-ink" : "bg-brand"
           }`}
         >
           <Icon name={s.icon} size={28} />
         </span>
-        <span className={`text-eyebrow eyebrow ${s.dark ? "text-green-bright" : "text-brand"}`}>{s.chip}</span>
+        <span className={`text-eyebrow eyebrow ${s.dark ? "text-cyan-bright" : "text-brand"}`}>{s.chip}</span>
       </div>
 
       <div className="flex flex-col gap-2.5">
@@ -96,7 +96,7 @@ function ServiceCard({ s }: { s: Service }) {
       </ul>
 
       <Button
-        variant={s.dark ? "green" : "primary"}
+        variant={s.dark ? "cyan" : "primary"}
         enquiry={s.topic}
         icon="arrow-right-white"
         className="self-stretch sm:self-start lg:self-end lg:justify-self-start"

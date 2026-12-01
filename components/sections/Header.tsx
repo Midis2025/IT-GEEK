@@ -68,7 +68,7 @@ export function Header() {
                 <a
                   href={link.href}
                   aria-current={active === link.href ? "true" : undefined}
-                  className={`relative rounded-md py-2 text-[15px] leading-6 font-medium transition-colors duration-200 after:absolute after:inset-x-0 after:bottom-0.5 after:h-0.5 after:origin-left after:rounded-full after:bg-green-bright after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 ${active === link.href ? "text-white after:scale-x-100" : "text-on-dark-muted after:scale-x-0"}`}
+                  className={`relative rounded-md py-2 text-[15px] leading-6 font-medium transition-colors duration-200 after:absolute after:inset-x-0 after:bottom-0.5 after:h-0.5 after:origin-left after:rounded-full after:bg-cyan-bright after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 ${active === link.href ? "text-white after:scale-x-100" : "text-on-dark-muted after:scale-x-0"}`}
                 >
                   {link.label}
                 </a>
@@ -80,7 +80,7 @@ export function Header() {
         <div className="flex items-center gap-2 sm:gap-3 lg:gap-6">
           <a
             href={site.phoneHref}
-            className="flex items-center gap-2 rounded-lg py-2 text-sm leading-5 font-semibold text-white transition-colors hover:text-green-bright max-lg:size-11 max-lg:justify-center"
+            className="flex items-center gap-2 rounded-lg py-2 text-sm leading-5 font-semibold text-white transition-colors hover:text-cyan-bright max-lg:size-11 max-lg:justify-center"
           >
             <Icon name="phone-green" size={18} />
             <span className="max-lg:sr-only">

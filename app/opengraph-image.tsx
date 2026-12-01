@@ -30,7 +30,7 @@ export default async function OpengraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <div style={{ display: "flex", flexWrap: "wrap", fontSize: 76, fontWeight: 800, lineHeight: 1.1, letterSpacing: -2 }}>
             <span>Microsoft 365 & antivirus experts who&nbsp;</span>
-            <span style={{ color: "#22C55E" }}>fix it fast.</span>
+            <span style={{ color: "#00D4FF" }}>fix it fast.</span>
           </div>
           <div style={{ fontSize: 30, color: "#A9B8D6" }}>Australian remote IT support · No fix, no pay</div>
         </div>

@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
 
-type EyebrowProps = { children: ReactNode; tone?: "brand" | "green"; index?: string };
+type EyebrowProps = { children: ReactNode; tone?: "brand" | "cyan"; index?: string };
 
 /** Small-caps section label with an accent rule and an optional monospaced section index ("01"). */
 export function Eyebrow({ children, tone = "brand", index }: EyebrowProps) {
-  const toneClass = tone === "green" ? "text-green-bright" : "text-brand";
+  const toneClass = tone === "cyan" ? "text-cyan-bright" : "text-brand";
   return (
     <p className={`text-eyebrow eyebrow ${toneClass}`}>
       {index && (
@@ -36,7 +36,7 @@ export function SectionHeader({ eyebrow, title, subtitle, id, align = "center", 
   const titleClass = `text-h2 ${dark ? "text-white" : "text-heading"}`;
   const subtitleClass = `text-lead ${dark ? "text-on-dark-muted" : "text-body"}`;
   const label = (
-    <Eyebrow tone={dark ? "green" : "brand"} index={index}>
+    <Eyebrow tone={dark ? "cyan" : "brand"} index={index}>
       {eyebrow}
     </Eyebrow>
   );

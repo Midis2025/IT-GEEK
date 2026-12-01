@@ -33,7 +33,7 @@ function SupportDeskVisual() {
             <p className="text-h5 text-heading">Today’s fixes</p>
             <p className="text-sm leading-[22px] text-muted">ITGeek remote support desk</p>
           </div>
-          <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-green-soft py-1 pr-3 pl-2.5 text-sm leading-5 font-semibold text-green-ink">
+          <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-cyan-soft py-1 pr-3 pl-2.5 text-sm leading-5 font-semibold text-cyan-ink">
             <Icon name="live-dot" size={8} />
             Example
           </span>
@@ -49,7 +49,7 @@ function SupportDeskVisual() {
                 <span className="block leading-[22px] text-body">{t.meta}</span>
               </span>
               {t.done ? (
-                <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-green-soft py-1 pr-2.5 pl-2 text-sm leading-5 font-semibold text-green-ink">
+                <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-cyan-soft py-1 pr-2.5 pl-2 text-sm leading-5 font-semibold text-cyan-ink">
                   <Icon name="check-green" size={14} />
                   Fixed
                 </span>
@@ -66,7 +66,7 @@ function SupportDeskVisual() {
       {/* Threat scan card: in flow on phones; from sm up it overlaps only the card's empty bottom padding. */}
       <div className="float-slow-delayed mt-3 flex w-full flex-col gap-3.5 rounded-2xl border border-white/70 bg-white/[0.97] p-[18px] shadow-[0_24px_48px_-20px_rgb(3_8_26/0.5)] sm:absolute sm:bottom-0 sm:left-0 sm:z-10 sm:mt-0 sm:w-[300px]">
         <div className="flex items-center gap-3">
-          <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-green-soft">
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-cyan-soft">
             <Icon name="scan-shield" size={24} />
           </span>
           <span className="min-w-0 text-sm">
@@ -74,7 +74,7 @@ function SupportDeskVisual() {
             <span className="block leading-[22px] text-muted">Malware removed · Protected</span>
           </span>
         </div>
-        <span className="block h-1.5 rounded bg-linear-to-r from-green to-green-bright" />
+        <span className="block h-1.5 rounded bg-linear-to-r from-cyan to-cyan-bright" />
       </div>
     </div>
   );
@@ -110,7 +110,7 @@ export function Hero() {
       <div className="container-page grid items-center gap-12 pt-10 pb-14 sm:pt-16 md:gap-14 md:pb-20 lg:grid-cols-[minmax(0,1fr)_420px] lg:justify-between lg:gap-12 lg:pt-20 lg:pb-24 xl:grid-cols-[minmax(0,680px)_520px] xl:pt-24 xl:pb-28">
         <div className="flex flex-col items-start">
           <p className="inline-flex max-w-full items-center gap-2.5 rounded-2xl border border-white/12 bg-white/[0.04] py-1.5 pr-4 pl-1.5 text-sm leading-5 font-medium text-white sm:rounded-full">
-            <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-green-bright/16 px-2.5 py-1 text-green-bright">
+            <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-cyan-bright/16 px-2.5 py-1 text-cyan-bright">
               <Icon name="hero-tag-shield" size={14} />
               Specialists
             </span>
@@ -119,7 +119,7 @@ export function Hero() {
 
           <h1 id="hero-title" className="text-h1 mt-7 max-w-[660px] text-white">
             Microsoft 365 &amp; antivirus experts <br className="hidden lg:block" />
-            who <span className="text-green-bright">fix it fast.</span>
+            who <span className="text-cyan-bright">fix it fast.</span>
           </h1>
 
           <p className="text-lead mt-6 max-w-[580px] text-on-dark-muted">

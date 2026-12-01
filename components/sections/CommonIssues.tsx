@@ -34,11 +34,11 @@ export function CommonIssues() {
             return (
               <li key={issue.title} className="glass-light lift flex flex-col rounded-2xl p-6 xl:p-7">
                 <div className="flex items-center justify-between gap-3">
-                  <span className={`flex size-11 shrink-0 items-center justify-center rounded-xl ring-1 ring-inset ${m365 ? "bg-brand-soft ring-brand/10" : "bg-green-soft ring-green/10"}`}>
+                  <span className={`flex size-11 shrink-0 items-center justify-center rounded-xl ring-1 ring-inset ${m365 ? "bg-brand-soft ring-brand/10" : "bg-cyan-soft ring-cyan/10"}`}>
                     <Icon name={issue.icon} size={22} />
                   </span>
-                  <span className={`flex items-center gap-1.5 text-xs leading-4 font-semibold tracking-wide whitespace-nowrap ${m365 ? "text-brand" : "text-green-ink"}`}>
-                    <span aria-hidden="true" className={`size-1.5 rounded-full ${m365 ? "bg-brand" : "bg-green"}`} />
+                  <span className={`flex items-center gap-1.5 text-xs leading-4 font-semibold tracking-wide whitespace-nowrap ${m365 ? "text-brand" : "text-cyan-ink"}`}>
+                    <span aria-hidden="true" className={`size-1.5 rounded-full ${m365 ? "bg-brand" : "bg-cyan"}`} />
                     {issue.type}
                   </span>
                 </div>

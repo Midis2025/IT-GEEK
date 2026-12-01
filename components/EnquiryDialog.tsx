@@ -194,7 +194,7 @@ export function EnquiryDialog() {
 
         {status.kind === "success" ? (
           <div role="status" className="flex flex-col items-start gap-5">
-            <span className="flex size-14 items-center justify-center rounded-2xl bg-green-soft">
+            <span className="flex size-14 items-center justify-center rounded-2xl bg-cyan-soft">
               <Icon name="scan-shield" size={28} />
             </span>
             <h3 ref={successRef} tabIndex={-1} className="text-h4 text-heading outline-none">

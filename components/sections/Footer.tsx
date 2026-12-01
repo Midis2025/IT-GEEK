@@ -63,7 +63,7 @@ export function Footer() {
               {contact.map((c) => (
                 <li key={c.label}>
                   {c.href ? (
-                    <a href={c.href} className="flex w-fit items-center gap-2.5 transition-colors hover:text-green-bright max-lg:min-h-11">
+                    <a href={c.href} className="flex w-fit items-center gap-2.5 transition-colors hover:text-cyan-bright max-lg:min-h-11">
                       <Icon name={c.icon} size={18} />
                       {c.label}
                     </a>

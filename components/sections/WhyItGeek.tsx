@@ -39,7 +39,7 @@ export function WhyItGeek() {
           <ul data-reveal-group className="grid gap-x-10 gap-y-8 border-t border-white/10 pt-10 sm:grid-cols-2">
             {features.map((f) => (
               <li key={f.title} className="flex items-start gap-4">
-                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-green-bright/12 ring-1 ring-green-bright/20 ring-inset">
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-cyan-bright/12 ring-1 ring-cyan-bright/20 ring-inset">
                   <Icon name={f.icon} size={20} />
                 </span>
                 <div className="flex flex-col gap-1">
@@ -63,7 +63,7 @@ export function WhyItGeek() {
             >
               <dt className="text-base leading-[26px] text-on-dark-muted">{s.label}</dt>
               <dd className="flex flex-col gap-3">
-                <span aria-hidden="true" className="text-index text-green-bright/80">
+                <span aria-hidden="true" className="text-index text-cyan-bright/80">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <span className="text-stat whitespace-nowrap text-white">{s.value}</span>

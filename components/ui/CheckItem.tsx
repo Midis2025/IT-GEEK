@@ -5,7 +5,7 @@ export function CheckItem({ text, dark = false }: { text: string; dark?: boolean
   return (
     <li className="flex items-start gap-3">
       <span
-        className={`mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full ${dark ? "bg-green-bright/16" : "bg-green-soft"}`}
+        className={`mt-0.5 flex size-[22px] shrink-0 items-center justify-center rounded-full ${dark ? "bg-cyan-bright/16" : "bg-cyan-soft"}`}
       >
         <Icon name={dark ? "check-green-dark" : "check-green"} size={14} />
       </span>

@@ -12,12 +12,12 @@
   --color-body: #475569;
   --color-muted: #64748b;
   --color-on-dark-muted: #a9b8d6;
-  --color-green: #16a34a;
-  --color-green-bright: #22c55e;
-  --color-green-soft: #e7f8ee;
-  /* Darker green used only where green carries text, so it meets WCAG AA (4.5:1). */
-  --color-green-ink: #15803d;
-  --color-green-ink-hover: #116932;
+  --color-cyan: #0099b8;
+  --color-cyan-bright: #00d4ff;
+  --color-cyan-soft: #e6fbff;
+  /* Darker cyan used only where cyan carries text, so it meets WCAG AA (4.5:1). */
+  --color-cyan-ink: #007a99;
+  --color-cyan-ink-hover: #00637d;
   --color-red-soft: #fdecec;
   --color-danger: #c42b31;
   --color-amber: #f5a524;
@@ -62,7 +62,7 @@
   }
 
   .on-dark :focus-visible {
-    outline-color: var(--color-green-bright);
+    outline-color: var(--color-cyan-bright);
   }
 
   ::selection {
@@ -164,13 +164,13 @@
   .bg-ambient {
     background:
       radial-gradient(55% 45% at 0% 0%, rgb(11 99 229 / 0.06), transparent 70%),
-      radial-gradient(45% 45% at 100% 100%, rgb(22 163 74 / 0.045), transparent 70%),
+      radial-gradient(45% 45% at 100% 100%, rgb(0 212 255 / 0.045), transparent 70%),
       #fff;
   }
   .bg-ambient-subtle {
     background:
       radial-gradient(55% 50% at 100% 0%, rgb(11 99 229 / 0.07), transparent 70%),
-      radial-gradient(45% 50% at 0% 100%, rgb(22 163 74 / 0.05), transparent 70%),
+      radial-gradient(45% 50% at 0% 100%, rgb(0 212 255 / 0.05), transparent 70%),
       var(--color-subtle);
   }
 

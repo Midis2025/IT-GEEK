@@ -147,8 +147,8 @@ function AustraliaMap() {
           ))}
         </clipPath>
         <radialGradient id="coverage-glow" cx="0.5" cy="0.5" r="0.5">
-          <stop offset="0%" stopColor="#22c55e" stopOpacity="0.55" />
-          <stop offset="100%" stopColor="#22c55e" stopOpacity="0" />
+          <stop offset="0%" stopColor="#00d4ff" stopOpacity="0.55" />
+          <stop offset="100%" stopColor="#00d4ff" stopOpacity="0" />
         </radialGradient>
       </defs>
 
@@ -175,7 +175,7 @@ function AustraliaMap() {
             key={r.key}
             d={r.d}
             fill="none"
-            stroke="#22c55e"
+            stroke="#00d4ff"
             strokeOpacity="0.45"
             strokeWidth="1.4"
             strokeDasharray="3 7"
@@ -191,12 +191,12 @@ function AustraliaMap() {
             <circle
               r="9"
               fill="none"
-              stroke="#22c55e"
+              stroke="#00d4ff"
               strokeWidth="2"
               className="coverage-pulse"
               style={{ animationDelay: `${(i * 0.45).toFixed(2)}s` }}
             />
-            <circle r="6.5" fill="#22c55e" stroke="#071330" strokeWidth="2.5" />
+            <circle r="6.5" fill="#00d4ff" stroke="#071330" strokeWidth="2.5" />
             <circle r="2.2" fill="#fff" />
             <text
               x={c.label.dx}
@@ -248,14 +248,14 @@ export function Coverage() {
 
           <ul data-reveal-group className="grid gap-3 sm:grid-cols-2 xl:grid-cols-1">
             <li className="glass-light flex items-start gap-4 rounded-2xl p-5">
-              <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-green-soft text-green-ink ring-1 ring-green/15 ring-inset">
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-cyan-soft text-cyan-ink ring-1 ring-cyan/15 ring-inset">
                 <RemoteIcon />
               </span>
               <div className="flex flex-col gap-1">
                 <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
                   <span className="text-h5 text-heading">Remote support</span>
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-green-soft px-2.5 py-0.5 text-xs leading-5 font-semibold text-green-ink">
-                    <span aria-hidden="true" className="size-1.5 rounded-full bg-green" />
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-cyan-soft px-2.5 py-0.5 text-xs leading-5 font-semibold text-cyan-ink">
+                    <span aria-hidden="true" className="size-1.5 rounded-full bg-cyan" />
                     Australia-wide
                   </span>
                 </p>
@@ -302,10 +302,10 @@ export function Coverage() {
               <p className="text-eyebrow text-on-dark-muted">Nationwide remote coverage</p>
               <p className="text-h4 text-white">All 8 states &amp; territories</p>
             </div>
-            <p className="inline-flex items-center gap-2 self-start rounded-full bg-green-bright/14 px-3 py-1.5 text-sm leading-5 font-semibold text-green-bright ring-1 ring-green-bright/30 ring-inset sm:self-auto">
+            <p className="inline-flex items-center gap-2 self-start rounded-full bg-cyan-bright/14 px-3 py-1.5 text-sm leading-5 font-semibold text-cyan-bright ring-1 ring-cyan-bright/30 ring-inset sm:self-auto">
               <span aria-hidden="true" className="relative flex size-2">
-                <span className="coverage-ping absolute inset-0 rounded-full bg-green-bright" />
-                <span className="relative size-2 rounded-full bg-green-bright" />
+                <span className="coverage-ping absolute inset-0 rounded-full bg-cyan-bright" />
+                <span className="relative size-2 rounded-full bg-cyan-bright" />
               </span>
               Remote support available
             </p>
@@ -314,7 +314,7 @@ export function Coverage() {
           <ol aria-label="States and territories covered by remote support" className="relative mt-4 grid grid-cols-8 gap-1">
             {STATES.map((s) => (
               <li key={s} className="flex flex-col items-center gap-1.5">
-                <span aria-hidden="true" className="h-1 w-full rounded-full bg-green-bright/80" />
+                <span aria-hidden="true" className="h-1 w-full rounded-full bg-cyan-bright/80" />
                 <span className="text-[10px] leading-3 font-semibold tracking-wide text-on-dark-muted sm:text-[11px]">{s}</span>
               </li>
             ))}
@@ -330,7 +330,7 @@ export function Coverage() {
           >
             {cities.map((c) => (
               <li key={c.name} className="flex items-center gap-2 rounded-xl bg-white/[0.04] px-3 py-2 ring-1 ring-white/8 ring-inset">
-                <span aria-hidden="true" className="size-1.5 shrink-0 rounded-full bg-green-bright" />
+                <span aria-hidden="true" className="size-1.5 shrink-0 rounded-full bg-cyan-bright" />
                 <span className="text-sm leading-5 font-semibold text-white">{c.name},</span>
                 <abbr title={c.stateName} className="text-sm leading-5 text-on-dark-muted no-underline">
                   {c.state}

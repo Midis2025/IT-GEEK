@@ -3,15 +3,15 @@ import type { EnquiryTopic } from "@/lib/enquiry";
 import { ENQUIRY_HREF } from "@/lib/site";
 import { Icon } from "./Icon";
 
-type Variant = "primary" | "green" | "outline-dark" | "white";
+type Variant = "primary" | "cyan" | "outline-dark" | "white";
 type Size = "md" | "lg";
 
 // One button system: 10px radius, solid fills without coloured glows, a 1px lift on hover for filled buttons.
 const variants: Record<Variant, string> = {
   primary:
     "border border-transparent bg-brand text-white shadow-[0_1px_2px_rgb(10_20_48/0.12)] hover:-translate-y-px hover:bg-brand-hover",
-  green:
-    "border border-transparent bg-green-ink text-white shadow-[0_1px_2px_rgb(10_20_48/0.12)] hover:-translate-y-px hover:bg-green-ink-hover",
+  cyan:
+    "border border-transparent bg-cyan-ink text-white shadow-[0_1px_2px_rgb(10_20_48/0.12)] hover:-translate-y-px hover:bg-cyan-ink-hover",
   "outline-dark": "border border-white/30 text-white hover:border-white/60 hover:bg-white/[0.06]",
   white: "border border-line bg-white text-heading hover:-translate-y-px hover:border-heading/25 hover:bg-subtle",
 };

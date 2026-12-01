@@ -93,8 +93,8 @@ function PlanCard({ plan }: { plan: Plan }) {
           <Icon name={plan.icon} size={24} />
         </span>
         {dark && (
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-green-bright/14 px-3 py-1.5 text-sm leading-5 font-semibold text-green-bright ring-1 ring-green-bright/30 ring-inset">
-            <span aria-hidden="true" className="size-1.5 rounded-full bg-green-bright" />
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-cyan-bright/14 px-3 py-1.5 text-sm leading-5 font-semibold text-cyan-bright ring-1 ring-cyan-bright/30 ring-inset">
+            <span aria-hidden="true" className="size-1.5 rounded-full bg-cyan-bright" />
             Annual plans
           </span>
         )}
